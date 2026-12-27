@@ -44,14 +44,14 @@ function show(i){
  modal.querySelector("video")?.pause()
 let [url,name,price]=models[i]
 let desc=name.startsWith('Милан')?'Тонкие золотистые отметки на деревянном циферблате оставляют больше места для цвета.':name.startsWith('Бруклин')?'Через открытый циферблат видна стена. Основа из МДФ дополнена зеркальными вставками.':name.startsWith('Лондон')?'Римские цифры расположены по краю круглого деревянного циферблата.':'Фотографии и описание этой модели доступны в исходном каталоге SECUNDUS.'
-if(i===28)popup(`<img src="london.webp" alt="Лондон — слоновая кость">
+if(londonOptions.includes(i))popup(`<img src="${photos[i]}.webp" alt="${name}">
 <div class="ivory">
-<div class="finish">Слоновая кость · Зеркальное золото</div>
+<div class="finish">${i===28?"Слоновая кость · Зеркальное золото":shadeTitle[i]}</div>
 <h3>Лондон</h3>
 <div class="cost"><strong>${price} ₽</strong><span>${dims(i)}</span></div>
-<p>На тёплом фоне цвета слоновой кости римские цифры ловят свет. В утреннем солнце золото сияет ярче, а к вечеру даёт мягкие блики.</p>
+${i===28?`<p>На тёплом фоне цвета слоновой кости римские цифры ловят свет. В утреннем солнце золото сияет ярче, а к вечеру даёт мягкие блики.</p>`:`<p>${desc}</p>`}
 <button class="btn" id="ask">Оставить заявку</button>
-<dl>
+${i===28?`<dl>
 <dt>Основа и отделка</dt>
 <dd>Фрезеруем корпус из плотного листа МДФ, грунтуем и шлифуем поверхность. Затем наносим полиуретановую краску цвета слоновой кости.</dd>
 <dt>Циферблат и инкрустация</dt>
@@ -60,7 +60,7 @@ if(i===28)popup(`<img src="london.webp" alt="Лондон — слоновая �
 <dd>Часовая и минутная стрелки движутся без слышимого тиканья. Секундной стрелки нет.</dd>
 <dt>Упаковка для отправки</dt>
 <dd>Укладываем часы в двойную упаковку с защитными вставками из пенопласта, чтобы уберечь корпус и декор в пути.</dd>
-</dl></div>`)
+</dl>`:`<p><a target="_blank" rel="noopener" href="${url}">Фото и характеристики</a></p>`}</div>`)
 else
 popup((photos[i]?'<img src="'+photos[i]+'.webp" alt="'+name+'">':'')+'<h3>'+name+'</h3><div class="cost"><strong>'+price+' ₽</strong><span>'+dims(i)+'</span></div><p>'+desc+'</p><p><a target="_blank" rel="noopener" href="'+url+'">Фото и характеристики</a></p><button class=btn id=ask>Оставить заявку</button>')
 if([26,27,30].includes(i))bodybox.querySelector('img').insertAdjacentHTML('afterend','<small>Визуализация цвета</small>')

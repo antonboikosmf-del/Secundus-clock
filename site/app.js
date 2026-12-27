@@ -74,6 +74,18 @@ if(siblings.length>1){
  bodybox.querySelector('.cost').after(label)
 }
 if(i===28)londonGallery()
+else if(londonOptions.includes(i)){
+ const photo=bodybox.querySelector('img')
+ const caption=photo.nextElementSibling
+ const gallery=document.createElement('div')
+ gallery.className='gallery'
+ const frame=document.createElement('div')
+ frame.className='frame'
+ photo.replaceWith(gallery)
+ frame.append(photo)
+ gallery.append(frame)
+ if(caption?.matches('small'))gallery.append(caption)
+}
 const photo=bodybox.querySelector("img");if(photo)enableZoom(photo)
 ask.onclick=()=>{modal.querySelector('video')?.pause();order(name)}
 }

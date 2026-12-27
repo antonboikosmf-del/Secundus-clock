@@ -29,10 +29,12 @@ jobs:
           [[ "$FTP_HOST" =~ ^[A-Za-z0-9.-]+$ ]]
           [[ "$FTP_TEST_ROOT" =~ ^(/[A-Za-z0-9._-]+)*/?$ ]]
           [[ "/$FTP_TEST_ROOT/" != *"/../"* ]]
+          remote_root="${FTP_TEST_ROOT#/}"
+          remote_root="${remote_root%/}"
           test -f site/index.html
           while IFS= read -r -d '' file; do
             curl --fail --silent --show-error --ssl-reqd --ftp-create-dirs \
               --connect-timeout 15 --max-time 120 --retry 2 \
               --user "$FTP_USER:$FTP_PASSWORD" --upload-file "$file" \
-              "ftp://$FTP_HOST:21/${FTP_TEST_ROOT#/}/$file" >/dev/null
+              "ftp://$FTP_HOST:21/${remote_root:+$remote_root/}$file" >/dev/null
           done < <(find site -type f -print0)

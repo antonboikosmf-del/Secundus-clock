@@ -1,0 +1,120 @@
+<!doctype html><html lang=ru><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>SECUNDUS — настенные часы и декор</title>
+<style>
+#close{z-index:2}
+dialog:has(.gallery){width:min(920px,95vw)}
+.gallery img{margin:0;max-height:none;aspect-ratio:1;object-fit:cover}
+.frame{position:relative}
+.frame video{width:100%;aspect-ratio:1;border-radius:14px;background:#111;vertical-align:top}.frame [hidden]{display:none}.thumbs button{min-width:0}.thumbs button:last-child{position:relative}.thumbs button:last-child:after{content:"▶";position:absolute;inset:2px;display:grid;place-items:center;background:#10251c88;color:white;font-size:20px;border-radius:6px}
+.frame>img{touch-action:pan-y pinch-zoom;user-select:none;cursor:grab}
+.frame button{position:absolute;top:50%;transform:translateY(-50%);background:#fffef9eb;border-radius:50%;width:40px;height:40px;font:30px/36px Arial;left:9px}
+.frame button+button{left:auto;right:9px}
+.thumbs{display:flex;gap:8px;margin:12px 0}
+.thumbs button{width:20%;max-width:65px;border:2px solid transparent;padding:2px;border-radius:10px}
+.thumbs img{border-radius:6px}
+.thumbs [aria-pressed=true]{border-color:#153f35}
+.gallery small{margin-bottom:20px}
+@media(min-width:760px){#bodybox:has(.gallery){display:flow-root;padding-top:12px}.gallery{float:left;width:53%;margin-right:5%} .gallery+h3{padding-top:36px}}
+@media(max-width:759px){dialog:has(.gallery){max-width:480px;padding:20px}.gallery{max-width:46vh;margin:auto}}
+*{box-sizing:border-box}body{margin:0;color:#192f2a;background:#fcfbf8;font:16px Arial,sans-serif}a,button{color:inherit;text-decoration:none;cursor:pointer}button,input,select,textarea{font:inherit;background:none;border:0;color:inherit;padding:0}header,nav,.logo,.bar,footer,.row,.tools{display:flex;align-items:center;gap:2.6vw}header,footer,.bar,.row{justify-content:space-between}header,footer{padding:21px 5%}.logo{gap:10px;font-size:23px;letter-spacing:3px;font-weight:600}.mark{width:32px;height:32px;border:2px solid;border-radius:50%;position:relative}.mark:after{content:'';position:absolute;left:8px;top:4px;width:7px;height:10px;border:solid;border-width:0 2px 2px 0;transform:rotate(34deg)}nav,header button,.btn,.tools{font-size:15px}.btn,header button{display:inline-block;border:1px solid #173b33;padding:14px 24px;border-radius:32px}.btn,header button:hover,.btn:hover{background:#153f35;color:white}.btn:hover{background:#306154}nav a:hover,footer a:hover{text-decoration:underline}
+#hero{height:clamp(450px,38vw,730px);position:relative;background:#f1e7db url(hero.webp) center/cover;display:flex;align-items:center;padding:0 6%}h1,h2,h3{font:normal clamp(58px,5.7vw,115px)/1 Georgia,serif;letter-spacing:-.045em;margin:0}#hero p{font-size:clamp(17px,1.36vw,26px);margin:22px 0 32px}.tag{position:absolute;bottom:6%;right:5%;background:#fffcf1ed;border-radius:40px;padding:12px 20px;font-size:14px}.tag b{font-size:18px;margin-right:8px;font-weight:400}section{padding:56px 5%}h2{font-size:clamp(40px,4vw,82px)}h3{font-size:32px}.tools{gap:9px}.tools input,select,form input,textarea{border:1px solid #cccfc7;border-radius:30px;padding:13px 18px;min-width:0}select{appearance:none;padding-right:40px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16'%3E%3Cpath d='M3 6l5 5 5-5' stroke='%23193a30' fill='none'/%3E%3C/svg%3E") no-repeat right 15px center}.tools input{width:210px;padding-left:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Cg fill='none' stroke='%23193a30' stroke-width='1.6'%3E%3Ccircle cx='9' cy='9' r='7'/%3E%3Cpath d='M14 14L21 21'/%3E%3C/g%3E") no-repeat 14px center}
+#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px 1.6vw;margin:32px 0}article button{width:100%;text-align:left}img{display:block;width:100%;border-radius:14px;object-fit:cover}article img{aspect-ratio:1.13;transition:.3s}article button:hover img{filter:brightness(.92)}article .row{margin-top:16px;font-size:19px}small{display:block;color:#58665e;margin:8px 0;font-size:14px}.row{padding:17px 0;border-bottom:1px solid #ddd;text-align:left;width:100%;gap:12px}.row span{flex:1}.row:hover{color:#41816a}.row b{font-weight:500;white-space:nowrap}article .row{padding:0;border:0}.split{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%;background:#efece4}.split img{height:360px}.split p,dialog p{line-height:1.6;max-width:520px}footer{flex-wrap:wrap;padding-block:45px}dialog{border:none;border-radius:22px;padding:32px;width:min(490px,94%);background:#fcfbf8;color:inherit}dialog::backdrop{background:#12292080}dialog img{max-height:36vh;object-fit:contain;margin-bottom:20px}#close{position:absolute;right:11px;top:11px;border-radius:50%;background:white;width:38px;height:38px;font-size:26px}dialog a{text-decoration:underline}form{display:grid;gap:15px}form input,textarea{width:100%;margin-top:5px;border-radius:12px}#more{margin-top:20px;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:950px){nav{display:none}.bar{align-items:start;gap:22px;flex-direction:column}#hero{background-position:58% center}h1{font-size:5.8vw}#grid{grid-template-columns:1fr 1fr}}
+@media(max-width:660px){header{padding:17px 4%}.logo{font-size:16px;letter-spacing:1.6px;gap:6px}.mark{width:26px;height:26px}.mark:after{left:6px;top:1px}header button{padding:11px 13px;font-size:13px}#hero{height:540px;align-items:start;padding:32px 5%;background:linear-gradient(#f3e5d6 0%,#f3e5d6 32%,transparent 54%),url(hero.webp) 83% bottom/auto 320px no-repeat}h1{font-size:clamp(39px,10.6vw,58px)}#hero p{margin:12px 0 18px;font-size:16px}.tag{bottom:14px;font-size:13px;padding:7px 13px}section{padding:34px 5%}.tools{width:100%;font-size:14px}.tools input{flex:1;width:0}#grid{gap:22px 12px;margin:22px 0}article .row{font-size:16px;display:block}article b{display:block;margin-top:5px}small{font-size:13px}.split{display:block}.split img{height:250px;margin-bottom:22px}footer{flex-direction:column;gap:22px}.row{font-size:14px}dialog{padding:28px 20px}}
+#bodybox img.enlarge{cursor:zoom-in}
+#viewer{margin:0;padding:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#101614f5;border-radius:0;overflow:hidden}
+#viewer::backdrop{background:#10161499}
+#viewer .canvas{height:100%;display:grid;grid-template: max-content / max-content;place-content:safe center;overflow:auto;overscroll-behavior:contain}
+#viewer img{width:auto;height:auto;max-height:none;max-width:none;object-fit:contain;margin:0;border-radius:0;cursor:zoom-in}
+#viewer .big img{cursor:zoom-out}
+#viewer button{position:absolute;top:max(14px,env(safe-area-inset-top));right:16px;background:white;border-radius:50%;width:44px;height:44px;font-size:30px;box-shadow:0 2px 12px #0003}
+#viewer button+button{right:70px;font-size:16px}
+html:has(#viewer[open]){overflow:hidden}
+.ivory{padding-top:18px}
+.ivory .finish{font-size:14px;color:#836127;letter-spacing:.03em}
+.ivory h3{font-size:46px;margin:9px 0 16px}
+.cost{display:flex;align-items:center;gap:18px}
+.cost strong{font-size:23px;font-weight:500}
+.cost span{border-left:1px solid #cfcac1;padding-left:18px}
+.ivory dl{margin:22px 0 0}
+.ivory dt{border-top:1px solid #dedbd1;padding:13px 0 6px;font-weight:600}
+.ivory dd{margin:0 0 14px;line-height:1.45;color:#414e49}
+@media(min-width:760px){#bodybox:has(.ivory){display:grid;grid-template-columns:1.1fr 1fr;gap:5%;align-items:start}#bodybox .gallery{width:100%;margin:0;position:sticky;top:10px}.ivory{padding-top:8px}}
+@media(max-width:759px){.ivory{padding-top:0}.ivory h3{font-size:38px}}
+#delivery{background:#e9eee8;display:flex;align-items:center;gap:3vw}
+#delivery div{flex:1}
+#delivery p{line-height:1.55;max-width:620px;margin:14px 0 0}
+#bodybox .shipping{font-size:15px;color:#164537;background:#e9eee8;padding:10px 14px;border-radius:10px;line-height:1.4;margin:14px 0}
+@media(max-width:760px){#delivery{flex-direction:column;align-items:flex-start;gap:20px}}
+header{padding:26px 5%;position:relative;z-index:3;color:#28241e}
+header .logo{letter-spacing:.17em;font-size:21px}
+.phone{font-size:15px;white-space:nowrap}
+#burger{display:none}
+#hero{isolation:isolate;overflow:hidden;background:#24160e;height:clamp(46vw,calc(100svh - 84px),65vw);color:#fffaf2;padding:0 5%;touch-action:pan-y pinch-zoom}
+#hero .scene{position:absolute;inset:0;z-index:-3;height:100%;border-radius:0;object-position:70% 0;transition:opacity .55s}
+#hero .scene:nth-child(2){opacity:0;object-position:70% 0}
+#hero.light .scene:nth-child(2){opacity:1}
+#hero:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#140c06ab,transparent 23%),linear-gradient(90deg,#140b064d,transparent 55%)}
+#hero.light:before{background:linear-gradient(0deg,#201306ab,transparent 23%),linear-gradient(90deg,#291c12bd,transparent 57%)}
+#hero h1{font-size:5.95vw;line-height:1.04;letter-spacing:-.048em;text-shadow:0 2px 22px #24120430}
+#hero .btn{margin-top:36px;background:#fffaf2;color:#271d13;border:none;border-radius:3px;padding:18px 49px;font-size:16px}
+#hero .btn:hover{background:#e8ddce}
+.chooser{position:absolute;bottom:5%;right:5%;display:flex;align-items:center;gap:10px}
+.change{width:44px;height:44px;border-radius:50%;border:1px solid #fff9;display:grid;place-items:center}
+.change:hover{background:#fff3}
+.change svg{width:20px;fill:none;stroke:currentColor;stroke-width:1.5}
+#featured{margin-right:12px;padding:10px 0;font-size:15px}
+#featured:hover{text-decoration:underline}
+#catalog{padding-top:6vw}
+@media(max-width:1050px){
+#burger{display:block;border:0;padding:10px 0}
+#burger:hover{background:none;color:inherit}
+header{padding:14px 5%}
+.phone{display:none}
+#links{display:none;position:absolute;top:100%;left:0;width:100%;background:#fcfbf8;padding:18px 5% 30px;align-items:start;gap:22px}
+#links.open{display:flex;flex-direction:column}
+}
+@media(max-aspect-ratio: 6/5),(max-width:660px){
+#hero{height:clamp(590px,calc(100svh - 66px),167vw);align-items:end;padding:0 6% 106px;background:#20160f}
+#hero .scene{height:68%;object-position:74% top}
+#hero .scene:nth-child(2){object-position:77% top;height:58%}
+#hero:before,#hero.light:before{background:linear-gradient(0deg,#20160f 32%,transparent 55%)}
+#hero.light:before{background:linear-gradient(0deg,#20160f 42%,transparent 60%)}
+#hero h1{font-size:clamp(36px,10.4vw,70px)}
+#hero .btn{padding:15px 34px;margin-top:22px}
+.chooser{right:6%;left:6%;bottom:21px;gap:7px}
+#featured{font-size:14px;margin-right:auto}
+#catalog{padding-top:40px}
+}
+@media(max-width:660px){header .logo{font-size:17px}}
+@media(prefers-reduced-motion:reduce){#hero .scene{transition:none}}
+</style><link rel="stylesheet" href="studio.css">
+<header><a class=logo href="#"><i class=mark></i>SECUNDUS</a><nav id=links><a href="#catalog">Каталог</a><a href="#decor">Настенный декор</a><a href="#about">О бренде</a><a href="#delivery">Доставка</a><a href="#contacts">Контакты</a></nav><a class=phone href="tel:+79787113997">+7 (978) 711-39-97</a><button id=burger aria-controls=links aria-expanded=false>Меню</button></header>
+<div id=hero aria-label="Часы в интерьере">
+<img class=scene src=room.webp fetchpriority=high alt="Часы Лондон в цвете слоновой кости над ореховой консолью">
+<img class=scene src=hero.webp alt="Изумрудные часы Милан на светлой стене">
+<div class=intro><h1>Дизайнерские<br>настенные часы</h1><a class=btn href="#catalog">В каталог</a></div>
+<div class=chooser><button id=featured aria-live=polite>Лондон · Слоновая кость</button>
+<button class=change aria-label="Предыдущий интерьер"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button class=change aria-label="Следующий интерьер"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div>
+<section id=catalog><div class=bar><div><span class="kicker">SECUNDUS</span><h2>Коллекция часов</h2></div><div class=tools><input id=q type=search placeholder="Найти модель" aria-label="Поиск по модели или цвету"><select id=size aria-label="Размер"><option value="">Все размеры</option><option>36 см</option><option>40 см</option><option>60 см</option></select></div></div><div id=grid></div><button id=more aria-controls="list"></button><div id=list></div></section>
+<section id="decor" class="story">
+<img loading="lazy" src="vertical.webp" alt="Вертикальные зеркальные часы над деревянной скамьёй">
+<div><span class="kicker">Настенный декор</span><h2>По вертикали</h2><p>Между дверными проёмами или рядом с высоким окном порой остаётся совсем немного места. Узкая зеркальная композиция подчёркивает высоту стены и отражает свет.</p><p>Расскажите о своей комнате и укажите размеры стены. Поможем подобрать форму и отделку.</p><button class="line" onclick="order('Настенный декор')">Обсудить декор</button></div>
+</section>
+<section id="about" class="story">
+<div><span class="kicker">Крым · с 2009 года</span><h2>Мастерская<br>SECUNDUS</h2><p>Мы создали марку SECUNDUS в Крыму. Здесь, в творческой мастерской «Фабрика декора», мы рисуем первые эскизы, изготавливаем циферблаты и собираем часы.</p><p>У каждой модели своя деталь. У «Лондона» свет играет на зеркальных цифрах, а сквозь открытый циферблат «Бруклина» виден цвет вашей стены.</p><button class="line" onclick="show(28)">Рассмотреть «Лондон»</button></div>
+<figure><img loading="lazy" src="craft.webp" alt="Установка объёмной цифры на циферблат"><img loading="lazy" src="detail.webp" alt="Детали циферблата SECUNDUS"></figure>
+</section>
+<section id="delivery"><div><span class="kicker">Заказ и доставка</span><h2>Бесплатно до<br>отделения СДЭК</h2><button class="btn" onclick="order()">Оставить заявку</button></div>
+<div class="faq">
+<details open><summary>Как получить заказ?</summary><p>Доставим заказ бесплатно до удобного вам отделения СДЭК. В комментарии к заявке можно указать город и адрес пункта выдачи.</p></details>
+<details><summary>Как упакованы часы?</summary><p>Для отправки модели «Лондон» используем двойную упаковку с пенопластовыми вставками. Они защищают корпус и декоративные элементы в пути.</p></details>
+<details><summary>Как оформить и оплатить заказ?</summary><p>Выберите модель и заполните заявку. В почтовом приложении отправьте подготовленное письмо в мастерскую. Детали заказа можно уточнить по телефону <a href="tel:+79787113997">+7 (978) 711-39-97</a>.</p><a class="line" href="https://secundus-clock.ru/payment">Способы оплаты</a></details>
+</div></section>
+<footer id="contacts"><div><a class="logo" href="#"><i class="mark"></i>SECUNDUS</a><p>Творческая мастерская «Фабрика декора»</p></div>
+<div><a href="#catalog">Каталог</a><a href="#decor">Настенный декор</a><a href="#about">О бренде</a><a href="#delivery">Доставка</a></div>
+<div><a href="tel:+79787113997">+7 (978) 711-39-97</a><a href="mailto:abp@mail.ru">abp@mail.ru</a><button class="line" onclick="order()">Связаться с мастерской</button></div></footer>
+<dialog id=modal><button id=close aria-label="Закрыть" onclick="modal.close()">×</button><div id=bodybox></div></dialog>
+<dialog id="viewer" aria-label="Увеличенное фото"><div class="canvas"><img alt=""></div><button aria-label="Закрыть фото" autofocus>×</button><button aria-label="Изменить масштаб">2×</button></dialog>
+<script src=models.js></script><script src=app.js></script></html>
